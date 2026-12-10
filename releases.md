@@ -1,8 +1,9 @@
 # HISPlayer Android SDK Release Notes
 
 ### Version 2.12.0
-##### December 1, 2026
+##### December 10, 2026
 - [Improvement] Improved video rendering stability for Windows with DirectX11.
+- [**Added**] SetLogLevel API to set the HISPlayer log level.
 
 ### Version 2.11.0
 ##### September 23, 2026
