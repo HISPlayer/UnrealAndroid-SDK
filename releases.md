@@ -4,6 +4,7 @@
 ##### December 11, 2026
 - [**Added**] SetLogLevel API to set the HISPlayer log level.
 - [Improvement] Improved video rendering stability for Windows editor with DirectX11.
+- [Improvement] Improved software robustness.
 
 ### Version 2.11.0
 ##### September 23, 2026
