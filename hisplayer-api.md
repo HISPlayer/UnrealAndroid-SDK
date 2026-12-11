@@ -52,6 +52,11 @@ The following public APIs are provided by **HISPlayerTypes**.
 ## Functions
 Use the following UFunctions in your blueprint or script to make your custom HISPlayer implementation.
 
+#### static void SetLogLevel(HISPlayerLogLevel logLevel) // HISPlayer Set Log Level
+Set the HISPlayer log level. Messages below the selected level are not printed, and `NONE` disables all log messages.
+It can be called at any time, and it does not require `BeginPlay`.
+  * **Param1**: The log level. See `HISPlayerLogLevel`.
+
 #### static void BeginPlay(int numStreams) // HISPlayer BeginPlay
 Pre-initialize HISPlayer. You must call this function on BeginPlay before the SetUp.
   * **Param1**: The number of streams to instantiate.
